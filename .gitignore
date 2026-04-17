@@ -1,0 +1,18 @@
+# Dependencies
+node_modules/
+
+# Package files
+package.json
+package-lock.json
+bun.lock
+
+# Local config (contains sensitive info)
+auth.json
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/

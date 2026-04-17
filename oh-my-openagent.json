@@ -1,0 +1,55 @@
+{
+  "$schema": "https://raw.githubusercontent.com/code-yeongyu/oh-my-openagent/dev/assets/oh-my-opencode.schema.json",
+  "agents": {
+    "sisyphus": {
+      "model": "bailian/qwen-coder-plus"
+    },
+    "oracle": {
+      "model": "bailian/qwen-plus"
+    },
+    "explore": {
+      "model": "deepseek/deepseek-chat"
+    },
+    "librarian": {
+      "model": "deepseek/deepseek-chat"
+    },
+    "prometheus": {
+      "model": "bailian/qwen-plus"
+    },
+    "metis": {
+      "model": "deepseek/deepseek-reasoner"
+    },
+    "hephaestus": {
+      "model": "bailian/qwen-coder-plus"
+    },
+    "multimodal-looker": {
+      "model": "bailian/qwen-max"
+    },
+    "atlas": {
+      "model": "bailian/qwen-plus"
+    },
+    "momus": {
+      "model": "bailian/qwen-plus"
+    }
+  },
+  "categories": {
+    "visual-engineering": {
+      "model": "bailian/qwen-max"
+    },
+    "ultrabrain": {
+      "model": "bailian/qwen-plus"
+    },
+    "deep": {
+      "model": "deepseek/deepseek-reasoner"
+    },
+    "artistry": {
+      "model": "bailian/qwen-plus"
+    },
+    "quick": {
+      "model": "deepseek/deepseek-chat"
+    },
+    "writing": {
+      "model": "bailian/qwen-plus"
+    }
+  }
+}
